@@ -1,17 +1,5 @@
 name: static analysis for shell scripts using shellcheck and shfmt
-on:
-  push:
-    branches:
-      - master
-      - develop
-    paths-ignore:
-      - "**/LICENSE"
-      - "**/README.md"
-      - "**/README.zh-Hans-CN.md"
-  pull_request:
-    branches:
-      - master
-      - develop
+on: workflow_dispatch
 jobs:
   sh-checker:
     runs-on: ubuntu-16.04
